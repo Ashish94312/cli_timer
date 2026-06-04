@@ -1,0 +1,3 @@
+Task: Build an alarm clock as a Python CLI application. CLI only, no web UI, no React, no database. There’s no detailed spec; decide what to build with the time you have.
+
+Use any AI tools you normally use. Before coding, use AI to refine requirements, design, and implementation plan, we want to see that thinking.
